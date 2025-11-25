@@ -1,0 +1,207 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  background: linear-gradient(to bottom right, rgb(30, 3, 55), #310440);
+  color: white;
+  line-height: 1.6;
+}
+
+
+header{
+  background-color: rgb(246, 245, 245);
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+nav.nav-links{
+  display: flex;
+  gap: 20px;
+}
+
+nav.nav-links a{
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+nav.nav-links a:hover{
+  background: #b2e835;
+  color: black;
+}
+
+
+.menu{
+  width: 35px;
+  cursor: pointer;
+  color: #b2e835;
+  display: none;
+}
+
+
+.container{
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.profile-pic{
+  width: 200px;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-width: 100%;
+}
+
+.project{
+  margin-bottom: 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  color: black;
+}
+
+.project-img{
+  width: 100%;
+  max-width: 550px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.project-link{
+  display: inline-block;
+  padding: 10px 20px;
+  background: #075537;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.project-link:hover{
+  background: #35a3e8;
+  color: black;
+}
+
+form{
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+input, textarea{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #b3b3b3;
+  border-radius: 6px;
+}
+
+.btn{
+  width: 160px;
+  padding: 12px;
+  background: #075537;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer{
+  text-align: center;
+  background: black;
+  color: white;
+  padding: 12px 0;
+  margin-top: 40px;
+}
+
+
+
+@media (max-width: 768px){
+
+  .menu {
+    display: block;
+  }
+
+
+  nav.nav-links{
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: black;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 8px;
+    gap: 10px;
+    width: 150px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  }
+
+  header:hover .nav-links{
+    display: flex;
+  }
+
+  header h1{
+    color: #310440;
+    font-size: 1.5rem;
+  }
+
+  .container{
+    padding: 10px;
+    margin: 30px auto;
+  }
+
+  input, textarea, .btn{
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+
+  header h1{
+    color: #310440;
+    font-size: 2rem;
+  }
+
+  nav.nav-links a{
+    color: #310440;
+    padding: 8px 15px;
+  }
+
+  .container{
+    max-width: 700px;
+  }
+
+  .project-img{
+    max-width: 90%;
+  }
+}
+
+@media (min-width: 1025px){
+  .container{
+    max-width: 1000px;
+  }
+
+  nav.nav-links a{
+    color: #310440;
+    font-size: 1rem;
+  }
+
+  header h1{
+    color: #310440;
+    font-size: 2.2rem;
+  }
+}
